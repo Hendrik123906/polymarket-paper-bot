@@ -1,5 +1,5 @@
 {
- "updated_at": 1795873723,
+ "updated_at": 1795874027,
  "bankroll": 2571.82,
  "bankroll_start": 50.0,
  "trades": 144,
@@ -7,10 +7,6 @@
  "win_rate": 0.792,
  "total_pnl": 2521.82,
  "equity": [
-  {
-   "t": 1795814024,
-   "v": 2443.45
-  },
   {
    "t": 1795814335,
    "v": 2443.45
@@ -806,9 +802,24 @@
   {
    "t": 1795873721,
    "v": 2571.82
+  },
+  {
+   "t": 1795874024,
+   "v": 2571.82
   }
  ],
- "open_positions": [],
+ "open_positions": [
+  {
+   "window_start": 1795873500,
+   "window_end": 1795874400,
+   "side": "UP",
+   "entry_price": 0.265,
+   "fair": 0.524,
+   "size": 5.0,
+   "shares": 18.87,
+   "btc_start": 58994.1
+  }
+ ],
  "recent_trades": [
   {
    "window_start": 1795589100,
