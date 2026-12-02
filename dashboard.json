@@ -1,20 +1,12 @@
 {
- "updated_at": 1796219027,
- "bankroll": 3459.54,
+ "updated_at": 1796219362,
+ "bankroll": 3472.08,
  "bankroll_start": 50.0,
- "trades": 199,
- "wins": 157,
- "win_rate": 0.789,
- "total_pnl": 3409.54,
+ "trades": 200,
+ "wins": 158,
+ "win_rate": 0.79,
+ "total_pnl": 3422.08,
  "equity": [
-  {
-   "t": 1796160842,
-   "v": 3294.11
-  },
-  {
-   "t": 1796161151,
-   "v": 3294.11
-  },
   {
    "t": 1796161438,
    "v": 3294.11
@@ -806,35 +798,18 @@
   {
    "t": 1796219027,
    "v": 3459.54
-  }
- ],
- "open_positions": [
-  {
-   "window_start": 1796218200,
-   "window_end": 1796219100,
-   "side": "DOWN",
-   "entry_price": 0.285,
-   "fair": 0.628,
-   "size": 5.0,
-   "shares": 17.54,
-   "btc_start": 59850.1
-  }
- ],
- "recent_trades": [
-  {
-   "window_start": 1795919400,
-   "window_end": 1795920300,
-   "side": "UP",
-   "entry_price": 0.095,
-   "fair": 0.697,
-   "size": 5.0,
-   "shares": 52.63,
-   "btc_start": 59247.5,
-   "btc_end": 59282.8,
-   "won": true,
-   "pnl": 47.63,
-   "bankroll_after": 2706.01
   },
+  {
+   "t": 1796219322,
+   "v": 3472.08
+  },
+  {
+   "t": 1796219361,
+   "v": 3472.08
+  }
+ ],
+ "open_positions": [],
+ "recent_trades": [
   {
    "window_start": 1795925700,
    "window_end": 1795926600,
@@ -1520,6 +1495,20 @@
    "won": true,
    "pnl": 13.87,
    "bankroll_after": 3459.54
+  },
+  {
+   "window_start": 1796218200,
+   "window_end": 1796219100,
+   "side": "DOWN",
+   "entry_price": 0.285,
+   "fair": 0.628,
+   "size": 5.0,
+   "shares": 17.54,
+   "btc_start": 59850.1,
+   "btc_end": 59845.2,
+   "won": true,
+   "pnl": 12.54,
+   "bankroll_after": 3472.08
   }
  ]
 }
